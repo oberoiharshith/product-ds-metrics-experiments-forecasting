@@ -3,3 +3,8 @@ __pycache__/
 *.pyc
 outputs/
 .DS_Store
+# generated data/outputs
+data/
+outputs/
+.venv/
+__pycache__/
