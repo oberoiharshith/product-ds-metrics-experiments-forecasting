@@ -8,11 +8,11 @@ It simulates a collaboration product similar to Figma where activation and colla
 
 ## Key outputs
 
-![DAU](outputs/plots/dau.png)
+![DAU](assets/dau.png)
 
-![Revenue](outputs/plots/revenue.png)
+![Revenue](assets/revenue.png)
 
-![Revenue Forecast](outputs/plots/revenue_forecast.png)
+![Revenue Forecast](assets/revenue_forecast.png)
 
 ---
 
