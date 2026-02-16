@@ -1,0 +1,19 @@
+kpis:
+  dau:
+    description: Daily active users (distinct active user_id).
+    grain: day
+  wau:
+    description: Weekly active users (rolling 7-day distinct users).
+    grain: day
+  activation_7d:
+    description: New user activates within 7 days (creates file OR comments OR shares).
+    grain: user
+  collab_rate:
+    description: Share/comment events per active user.
+    grain: day
+  paid_conversion_28d:
+    description: New user converts to paid seat within 28 days.
+    grain: user
+  seat_revenue:
+    description: Daily paid seat revenue (seats * price).
+    grain: day
